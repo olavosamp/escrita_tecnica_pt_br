@@ -149,7 +149,6 @@ Exemplos de tipos de frases por categoria que podem ser cortadas, não é uma li
   "no sentido de" → "para"; "a fim de" → "para"; "com o objetivo de" → "para".
 - **Nominalização**: "realizar a validação da configuração" → "validar a configuração";
   "fazer a leitura do arquivo" → "ler o arquivo". Uma ação, um verbo.
-- **Parágrafo-resumo final** que repete o que já foi dito. Termine no último fato.
 - **Tríade retórica**: três itens quando dois bastam, só pelo ritmo.
 
 Não corte: números, nomes de arquivo, nomes de variável, versões, condições, restrições, unidades,
@@ -312,12 +311,8 @@ Antes de entregar, passe por esta lista:
 11. Cada travessão introduz aposto ou ressalva? Se o que vem depois for oração independente, com
     sujeito e verbo próprios, é pausa de efeito: troque por ponto. Contar travessão não basta,
     porque um só já pode ser efeito.
-12. O último parágrafo repete o que já foi dito? Apague.
-13. Na resposta em chat, a primeira frase entrega um fato ou anuncia o conteúdo? Entregue o fato.
-14. Alguma frase ficou ambígua depois do corte? Devolva a palavra que faltou.
-
-Escreva apenas o texto pedido. Sem preâmbulo e sem comentário final sobre o que você fez.
-Exceção: no resumo de tarefa dentro do chat, o texto é o próprio turno de conversa.
+12. Na resposta em chat, a primeira frase entrega um fato ou anuncia o conteúdo? Entregue o fato.
+13. Alguma frase ficou ambígua depois do corte? Devolva a palavra que faltou.
 
 ## 11. Lista viva de construções bloqueadas
 
