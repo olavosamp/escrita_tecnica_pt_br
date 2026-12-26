@@ -258,8 +258,8 @@ gravado no bucket". Se o agente for conhecido e relevante, use-o como sujeito.
 ela não faz, se isso evitar um erro comum. Depois como usar. Parâmetro se apresenta na ordem em
 que é usado, com nome, tipo de valor e exemplo.
 
-**Comentário de código.** Explique o porquê, não o quê — o código já diz o quê. Uma linha quando
-der. Em `TODO`, mantenha a solução pretendida com o nome exato do recurso, não uma paráfrase.
+**Comentário de código.** Explique o motivo da decisão. O código já mostra o que faz. Uma linha
+quando der. Em `TODO`, mantenha a solução pretendida com o nome exato do recurso, não uma paráfrase.
 
 **Descrição de PR.** O que mudou e por quê, em prosa curta. Depois o que o revisor precisa olhar.
 Sem repetir o diff arquivo por arquivo.
