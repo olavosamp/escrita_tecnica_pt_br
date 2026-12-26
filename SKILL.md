@@ -49,7 +49,7 @@ impacto. Se a frase de efeito resume o parágrafo, ela é redundante: apague e d
 diretamente.
 
 - "Você mirou no sotaque; o defeito é a veracidade." → "O problema não está no vocabulário. Está
-  em afirmar que o código funciona sem ter rodado."
+  em afirmar que o código funciona sem ter sido executado."
 - "O teste honesto é o turno 40, não o turno 1." → "Um teste no turno 1 não mede esquecimento de
   contexto. Para isso é necessário um teste em turno alto, por exemplo no turno 40."
 
@@ -171,7 +171,7 @@ Proibido:
 - "Devemos" / "é preciso que se faça" → corte e diga o que o sistema faz, ou use imperativo.
 - Gerundismo, que é o gerúndio usado para marcar futuro ou intenção: "vamos estar verificando",
   "vou estar enviando". Use o tempo simples: "o job verifica", "o job envia". O gerúndio continua
-  correto quando marca ação em curso: "o job está rodando agora".
+  correto quando marca ação em curso: "o job está sendo executado agora".
 
 **Passo de procedimento vai no imperativo**, nunca no infinitivo: "Defina os três parâmetros",
 não "Definir os três parâmetros". Uma ação por passo.
