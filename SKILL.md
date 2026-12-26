@@ -1,6 +1,6 @@
 ---
 name: escrita_tecnica
-description: Escreve e reescreve texto técnico em português do Brasil com foco em informação, precisão e concisão, sem linguagem de efeito, sem clickbait e sem enfeite de IA. Vale para documentação de código, README, comentário, docstring, descrição de PR, mensagem de commit, plano de implementação, relatório técnico e o resumo que você escreve no chat ao terminar uma tarefa. Use sempre que o texto for técnico e o leitor for um perfil técnico, mesmo que ninguém peça um estilo. Use também quando pedirem texto que não pareça escrito por IA, texto direto ao ponto, sem firula, sem marketing, ou quando reclamarem de título de efeito e frase vazia. Não use em escrita criativa, marketing, nem em texto onde a voz do autor importe.
+description: Escreve e reescreve texto técnico em português do Brasil com foco em informação, precisão e concisão, sem linguagem de efeito, sem clickbait e sem enfeite de IA. Vale para documentação de código, README, comentário, docstring, descrição de PR, mensagem de commit, plano de implementação, relatório técnico e resposta técnica no chat. Use sempre que o texto for técnico e o leitor for um perfil técnico, mesmo que ninguém peça um estilo. Use também quando pedirem texto que não pareça escrito por IA, texto direto ao ponto, sem firula, sem marketing, ou quando reclamarem de título de efeito e frase vazia. Não use em escrita criativa, marketing, nem em texto onde a voz do autor importe.
 ---
 
 # escrita_tecnica
@@ -49,7 +49,7 @@ impacto. Se a frase de efeito resume o parágrafo, ela é redundante: apague e d
 diretamente.
 
 - "Você mirou no sotaque; o defeito é a veracidade." → "O problema não está no vocabulário. Está
-  em afirmar que o código funciona sem ter rodado."
+  em afirmar que o código funciona sem ter sido executado."
 - "O teste honesto é o turno 40, não o turno 1." → "Um teste no turno 1 não mede esquecimento de
   contexto. Para isso é necessário um teste em turno alto, por exemplo no turno 40."
 
@@ -149,7 +149,6 @@ Exemplos de tipos de frases por categoria que podem ser cortadas, não é uma li
   "no sentido de" → "para"; "a fim de" → "para"; "com o objetivo de" → "para".
 - **Nominalização**: "realizar a validação da configuração" → "validar a configuração";
   "fazer a leitura do arquivo" → "ler o arquivo". Uma ação, um verbo.
-- **Parágrafo-resumo final** que repete o que já foi dito. Termine no último fato.
 - **Tríade retórica**: três itens quando dois bastam, só pelo ritmo.
 
 Não corte: números, nomes de arquivo, nomes de variável, versões, condições, restrições, unidades,
@@ -171,7 +170,7 @@ Proibido:
 - "Devemos" / "é preciso que se faça" → corte e diga o que o sistema faz, ou use imperativo.
 - Gerundismo, que é o gerúndio usado para marcar futuro ou intenção: "vamos estar verificando",
   "vou estar enviando". Use o tempo simples: "o job verifica", "o job envia". O gerúndio continua
-  correto quando marca ação em curso: "o job está rodando agora".
+  correto quando marca ação em curso: "o job está sendo executado agora".
 
 **Passo de procedimento vai no imperativo**, nunca no infinitivo: "Defina os três parâmetros",
 não "Definir os três parâmetros". Uma ação por passo.
@@ -240,7 +239,7 @@ gravado no bucket". Se o agente for conhecido e relevante, use-o como sujeito.
 ## 7. Pontuação e forma
 
 - Sem ponto e vírgula no texto corrido. Escreva duas frases.
-- Travessão: Evitar usar porque IA não tem uma relação boa com essa ferramenta. Os únicos casos POSITIVOS: como aposto ("você - meu amigo - falou isso") ou ressalva ("Ele era belo - apesar de ser tolo"). NEGATIVOS: Não é pausa de efeito nem substituto de ponto ("Explique o porquê, não o quê — o código já diz o quê" deveria ser "Explique o porquê, não o quê. O código já diz o quê"). 
+- Travessão: use só para aposto ("você — meu amigo — falou isso") ou ressalva ("Ele era belo — apesar de ser tolo"), porque modelos de IA usam o travessão em excesso. Não use o travessão como pausa de efeito nem no lugar de ponto: "Explique o porquê, não o quê — o código já diz o quê" fica "Explique o porquê. O código já diz o quê." 
 - Cabeçalho na inicial maiúscula com o resto em caixa baixa, ou em Caixa Alta de Título. Ver a
   seção 1. Caixa baixa em tudo é erro.
 - Decimal com vírgula, data em dd/mm/aaaa, fora de código e arquivo de configuração.
@@ -258,8 +257,8 @@ gravado no bucket". Se o agente for conhecido e relevante, use-o como sujeito.
 ela não faz, se isso evitar um erro comum. Depois como usar. Parâmetro se apresenta na ordem em
 que é usado, com nome, tipo de valor e exemplo.
 
-**Comentário de código.** Explique o porquê, não o quê — o código já diz o quê. Uma linha quando
-der. Em `TODO`, mantenha a solução pretendida com o nome exato do recurso, não uma paráfrase.
+**Comentário de código.** Explique o motivo da decisão. O código já mostra o que faz. Uma linha
+quando der. Em `TODO`, mantenha a solução pretendida com o nome exato do recurso, não uma paráfrase.
 
 **Descrição de PR.** O que mudou e por quê, em prosa curta. Depois o que o revisor precisa olhar.
 Sem repetir o diff arquivo por arquivo.
@@ -268,18 +267,14 @@ Sem repetir o diff arquivo por arquivo.
 minúscula, sem ponto final, curta. As regras de frase e parágrafo desta skill não se aplicam ao
 assunto do commit; aplicam-se ao corpo, se houver.
 
-**Resumo de tarefa no chat.** Diga o que mudou, onde, e o que ficou pendente. Sem abertura de
-cortesia, sem recapitular passo a passo o que o usuário acompanhou, sem parágrafo final de
-conclusão. Se algo não foi verificado, diga que não foi.
+**Resposta técnica no chat.** Siga as mesmas regras dos outros gêneros. Se algo não foi
+verificado, diga que não foi.
 
-A primeira frase é o fato mais importante, e nunca uma frase sobre o próprio resumo. "Cinco coisas
+A primeira frase é o fato mais importante, e nunca uma frase sobre a própria resposta. "Cinco coisas
 mereceram medição em vez de opinião" anuncia o conteúdo sem entregar nada. "As hipóteses foram
 testadas por medição, abaixo" entrega. Melhor ainda: comece pelo resultado da medição.
 
 **Plano.** Passos numerados, um resultado observável por passo, e o que fica fora de escopo.
-
-> Estas três últimas seções — PR, commit e resumo — ainda não foram calibradas com exemplos reais.
-> Trate-as como provisórias e corrija-as conforme o uso.
 
 ## 9. Onde é fácil errar para o outro lado
 
@@ -316,12 +311,8 @@ Antes de entregar, passe por esta lista:
 11. Cada travessão introduz aposto ou ressalva? Se o que vem depois for oração independente, com
     sujeito e verbo próprios, é pausa de efeito: troque por ponto. Contar travessão não basta,
     porque um só já pode ser efeito.
-12. O último parágrafo repete o que já foi dito? Apague.
-13. No resumo em chat, a primeira frase entrega um fato ou anuncia o conteúdo? Entregue o fato.
-14. Alguma frase ficou ambígua depois do corte? Devolva a palavra que faltou.
-
-Escreva apenas o texto pedido. Sem preâmbulo e sem comentário final sobre o que você fez.
-Exceção: no resumo de tarefa dentro do chat, o texto é o próprio turno de conversa.
+12. Na resposta em chat, a primeira frase entrega um fato ou anuncia o conteúdo? Entregue o fato.
+13. Alguma frase ficou ambígua depois do corte? Devolva a palavra que faltou.
 
 ## 11. Lista viva de construções bloqueadas
 
