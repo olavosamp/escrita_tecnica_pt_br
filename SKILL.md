@@ -1,6 +1,6 @@
 ---
 name: escrita_tecnica
-description: Escreve e reescreve texto técnico em português do Brasil com foco em informação, precisão e concisão, sem linguagem de efeito, sem clickbait e sem enfeite de IA. Vale para documentação de código, README, comentário, docstring, descrição de PR, mensagem de commit, plano de implementação, relatório técnico e o resumo que você escreve no chat ao terminar uma tarefa. Use sempre que o texto for técnico e o leitor for um perfil técnico, mesmo que ninguém peça um estilo. Use também quando pedirem texto que não pareça escrito por IA, texto direto ao ponto, sem firula, sem marketing, ou quando reclamarem de título de efeito e frase vazia. Não use em escrita criativa, marketing, nem em texto onde a voz do autor importe.
+description: Escreve e reescreve texto técnico em português do Brasil com foco em informação, precisão e concisão, sem linguagem de efeito, sem clickbait e sem enfeite de IA. Vale para documentação de código, README, comentário, docstring, descrição de PR, mensagem de commit, plano de implementação, relatório técnico e resposta técnica no chat. Use sempre que o texto for técnico e o leitor for um perfil técnico, mesmo que ninguém peça um estilo. Use também quando pedirem texto que não pareça escrito por IA, texto direto ao ponto, sem firula, sem marketing, ou quando reclamarem de título de efeito e frase vazia. Não use em escrita criativa, marketing, nem em texto onde a voz do autor importe.
 ---
 
 # escrita_tecnica
@@ -268,11 +268,10 @@ Sem repetir o diff arquivo por arquivo.
 minúscula, sem ponto final, curta. As regras de frase e parágrafo desta skill não se aplicam ao
 assunto do commit; aplicam-se ao corpo, se houver.
 
-**Resumo de tarefa no chat.** Diga o que mudou, onde, e o que ficou pendente. Sem abertura de
-cortesia, sem recapitular passo a passo o que o usuário acompanhou, sem parágrafo final de
-conclusão. Se algo não foi verificado, diga que não foi.
+**Resposta técnica no chat.** Siga as mesmas regras dos outros gêneros. Se algo não foi
+verificado, diga que não foi.
 
-A primeira frase é o fato mais importante, e nunca uma frase sobre o próprio resumo. "Cinco coisas
+A primeira frase é o fato mais importante, e nunca uma frase sobre a própria resposta. "Cinco coisas
 mereceram medição em vez de opinião" anuncia o conteúdo sem entregar nada. "As hipóteses foram
 testadas por medição, abaixo" entrega. Melhor ainda: comece pelo resultado da medição.
 
@@ -314,7 +313,7 @@ Antes de entregar, passe por esta lista:
     sujeito e verbo próprios, é pausa de efeito: troque por ponto. Contar travessão não basta,
     porque um só já pode ser efeito.
 12. O último parágrafo repete o que já foi dito? Apague.
-13. No resumo em chat, a primeira frase entrega um fato ou anuncia o conteúdo? Entregue o fato.
+13. Na resposta em chat, a primeira frase entrega um fato ou anuncia o conteúdo? Entregue o fato.
 14. Alguma frase ficou ambígua depois do corte? Devolva a palavra que faltou.
 
 Escreva apenas o texto pedido. Sem preâmbulo e sem comentário final sobre o que você fez.
