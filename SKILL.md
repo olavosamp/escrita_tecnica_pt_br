@@ -240,7 +240,7 @@ gravado no bucket". Se o agente for conhecido e relevante, use-o como sujeito.
 ## 7. Pontuação e forma
 
 - Sem ponto e vírgula no texto corrido. Escreva duas frases.
-- Travessão: Evitar usar porque IA não tem uma relação boa com essa ferramenta. Os únicos casos POSITIVOS: como aposto ("você - meu amigo - falou isso") ou ressalva ("Ele era belo - apesar de ser tolo"). NEGATIVOS: Não é pausa de efeito nem substituto de ponto ("Explique o porquê, não o quê — o código já diz o quê" deveria ser "Explique o porquê, não o quê. O código já diz o quê"). 
+- Travessão: use só para aposto ("você — meu amigo — falou isso") ou ressalva ("Ele era belo — apesar de ser tolo"), porque modelos de IA usam o travessão em excesso. Não use o travessão como pausa de efeito nem no lugar de ponto: "Explique o porquê, não o quê — o código já diz o quê" fica "Explique o porquê. O código já diz o quê." 
 - Cabeçalho na inicial maiúscula com o resto em caixa baixa, ou em Caixa Alta de Título. Ver a
   seção 1. Caixa baixa em tudo é erro.
 - Decimal com vírgula, data em dd/mm/aaaa, fora de código e arquivo de configuração.
