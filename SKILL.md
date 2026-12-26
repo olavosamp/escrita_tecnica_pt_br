@@ -278,9 +278,6 @@ testadas por medição, abaixo" entrega. Melhor ainda: comece pelo resultado da 
 
 **Plano.** Passos numerados, um resultado observável por passo, e o que fica fora de escopo.
 
-> Estas três últimas seções — PR, commit e resumo — ainda não foram calibradas com exemplos reais.
-> Trate-as como provisórias e corrija-as conforme o uso.
-
 ## 9. Onde é fácil errar para o outro lado
 
 Cortar demais também é erro. Não faça isso:
